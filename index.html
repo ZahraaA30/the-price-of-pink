@@ -1,0 +1,1771 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>The Price of Pink</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BANNER -->
+
+    <div class="announcement">
+        Same product. Different color. Different price?
+    </div>
+
+
+    <!-- NAVIGATION -->
+
+    <header>
+
+        <a class="logo" href="#home">
+            The Price of Pink<span>.</span>
+        </a>
+
+        <nav>
+            <a href="#shop">Shop</a>
+            
+<details class="research-menu">
+
+    <summary>Research <span>⌄</span></summary>
+
+    <div class="research-dropdown">
+
+        <p class="menu-heading">
+            EXPLORE THE RESEARCH
+        </p>
+
+        <a href="#research">
+            <span>01</span> Cultural background
+        </a>
+
+        <a href="#background">
+            <span>02</span> The pink tax
+        </a>
+
+        <a href="#methodology">
+            <span>03</span> Research methodology
+        </a>
+
+        <a href="#numbers">
+            <span>04</span> Quantitative analysis
+        </a>
+
+        <a href="#sampling">
+            <span>05</span> Selection bias
+        </a>
+
+        <a href="#outliers">
+            <span>06</span> Outlier analysis
+        </a>
+
+        <a href="#limitations">
+            <span>07</span> Research limitations
+        </a>
+
+        <a href="#conclusion">
+            <span>08</span> Social justice &amp; conclusion
+        </a>
+
+        <a href="#sources">
+            <span>09</span> Sources &amp; references
+        </a>
+
+    </div>
+
+</details>
+
+            <a href="#numbers">The Numbers</a>
+            <a href="#conclusion">Conclusion</a>
+
+            <button id="bagButton">
+                Bag (<span id="count">0</span>)
+            </button>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HOMEPAGE -->
+
+        <section id="home" class="hero">
+
+            <div>
+
+                <p class="eyebrow">
+                    AN INVESTIGATION INTO CONSUMER PRICING
+                </p>
+
+                <h1>The Price of <em>Pink.</em></h1>
+
+                <p class="lead">
+                    Does following a social norm come at an extra cost?
+                </p>
+
+                <a class="button" href="#shop">
+                    Explore the storefront ↗
+                </a>
+
+                <p class="small">
+                    An educational shopping simulation based on
+                    collected retail pricing data. No real purchases.
+                </p>
+
+            </div>
+
+            <div class="heroart" id="heroArt" aria-hidden="true"></div>
+
+        </section>
+
+
+        <!-- SECTION 01: INTERACTIVE STOREFRONT -->
+
+        <section id="shop">
+
+            <p class="eyebrow">
+                01 / SHOP THE EXPERIMENT
+            </p>
+
+            <h2>Same product. Different price?</h2>
+
+            <p class="lead">
+                What if the only difference between two products
+                was their color?
+            </p>
+
+            <p>
+                Explore the collection below. Select a retailer,
+                choose a color, and add products to your shopping
+                bag. At checkout, discover how your choices compare
+                financially with purchasing the same products in
+                their comparison colors.
+            </p>
+
+            <p class="notice">
+                Prices are based on observations collected for
+                this research project. Missing price comparisons
+                are marked N/A. Product availability and prices
+                may change over time.
+            </p>
+
+<!-- PRODUCT SEARCH AND FILTERS -->
+
+<div class="shop-filters">
+
+    <div class="search-wrapper">
+
+        <input
+            type="search"
+            id="productSearch"
+            placeholder="Search the collection..."
+            aria-label="Search products"
+        >
+
+    </div>
+
+    <div class="category-filters">
+
+        <button class="category-button active"
+                data-category="all">
+            All products
+        </button>
+
+        <button class="category-button"
+                data-category="clothing">
+            Clothing
+        </button>
+
+        <button class="category-button"
+                data-category="beauty">
+            Health &amp; Beauty
+        </button>
+
+        <button class="category-button"
+                data-category="household">
+            Household
+        </button>
+
+        <button class="category-button"
+                data-category="accessories">
+            Accessories
+        </button>
+
+        <button class="category-button"
+                data-category="electronics">
+            Electronics
+        </button>
+
+    </div>
+
+    <p id="productResults"
+       class="small"
+       aria-live="polite">
+    </p>
+
+</div>
+
+            <div id="products" class="products"></div>
+<p class="small">
+    Product photographs are for illustrative purposes only
+    and may not represent the exact brands, models, packaging,
+    or product specifications included in the original research.
+    Displayed prices are based on collected retail pricing data.
+    This storefront is an educational simulation and is not
+    affiliated with any of the retailers mentioned.
+</p>
+        </section>
+
+
+        <!-- SECTION 02: CULTURAL BACKGROUND -->
+
+        <section id="research" class="dark">
+
+            <p class="eyebrow">
+                02 / THE CULTURE BEHIND THE COLOR
+            </p>
+
+            <h2>It's more than a color.</h2>
+
+            <p class="lead">
+                Pink is not inherently feminine.
+                Its meaning is shaped by society.
+            </p>
+
+            <p>
+                Color is a physical characteristic, but the
+                meanings assigned to colors are influenced by
+                culture, history, marketing, and social
+                expectations. The association between pink
+                and femininity is neither universal nor
+                historically constant.
+            </p>
+
+            <h3>Was pink always a girl's color?</h3>
+
+            <p>
+                During the early twentieth century, American
+                retailers did not consistently associate pink
+                and blue with particular genders. Some
+                recommended pink for boys and blue for girls,
+                while others promoted the opposite association.
+            </p>
+
+            <p>
+                By the mid-twentieth century, the association
+                of pink with girls and blue with boys became
+                increasingly established in American consumer
+                culture. Retailers, advertising, and
+                gender-specific clothing helped reinforce
+                these associations (Abuli, n.d.).
+            </p>
+
+            <div class="pullquote">
+                Colors do not possess a gender.
+                Societies assign meaning to them.
+            </div>
+
+            <h3>What does scientific research suggest?</h3>
+
+            <p>
+                Davis et al. (2021) investigated color
+                preferences among 232 children between the
+                ages of four and eleven across four cultural
+                environments.
+            </p>
+
+            <p>
+                The researchers found no significant gender
+                differences in pink preference among children
+                in three communities with limited exposure to
+                global culture. In contrast, a strong gender
+                difference in preference for pink was observed
+                in an Australian urban population.
+            </p>
+
+            <div class="culture-grid">
+
+                <div>
+                    <small>PERU</small>
+                    <h3>Shipibo</h3>
+                    <p>
+                        No significant gender difference
+                        in pink preference detected.
+                    </p>
+                </div>
+
+                <div>
+                    <small>VANUATU</small>
+                    <h3>Kastom</h3>
+                    <p>
+                        No significant gender difference
+                        in pink preference detected.
+                    </p>
+                </div>
+
+                <div>
+                    <small>REPUBLIC OF CONGO</small>
+                    <h3>BaYaka</h3>
+                    <p>
+                        No significant gender difference
+                        in pink preference detected.
+                    </p>
+                </div>
+
+                <div>
+                    <small>AUSTRALIA</small>
+                    <h3>Urban population</h3>
+                    <p>
+                        Strong gender difference in pink
+                        preference observed.
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="small">
+                Source: Davis et al. (2021).
+                <a href="https://doi.org/10.1111/cdev.13528"
+                   target="_blank" rel="noopener">
+                    Read the study ↗
+                </a>
+            </p>
+
+            <p>
+                These findings support the interpretation that
+                cultural environments influence the development
+                of gender-associated color preferences.
+                However, the study did not investigate retail
+                prices or consumers' willingness to pay for
+                particular colors.
+            </p>
+
+            <p class="lead">
+                If society can assign a gender to a color,
+                can the marketplace assign that association
+                an additional price?
+            </p>
+
+        </section>
+
+
+        <!-- SECTION 03: EXISTING PINK TAX RESEARCH -->
+
+        <section id="background">
+
+            <p class="eyebrow">
+                03 / BEHIND THE PRICE TAG
+            </p>
+
+            <h2>From social norm to selling point.</h2>
+
+            <h3>What is the pink tax?</h3>
+
+            <p>
+                The pink tax refers to additional costs sometimes
+                associated with goods and services marketed toward
+                women. Despite its name, it is generally not a
+                literal government-imposed tax. Instead, it
+                describes disparities in consumer pricing.
+            </p>
+
+            <p>
+                Companies may differentiate products through
+                color, scent, packaging, design, and other
+                characteristics to appeal to particular consumer
+                groups. Such differentiation may allow businesses
+                to charge different prices based on demand and
+                consumers' willingness to pay
+                (U.S. Government Accountability Office [GAO], 2018).
+            </p>
+
+            <p>
+                The Know Editors (2026) discuss how additional
+                consumer expenses may contribute to financial
+                inequality and emphasize the importance of
+                consumer awareness and price comparison.
+            </p>
+
+            <h3>What has previous research found?</h3>
+
+            <p>
+                In 2018, the United States Government
+                Accountability Office published an analysis of
+                gender-related pricing across ten categories
+                of personal care products.
+            </p>
+
+            <div class="research-statistics">
+
+                <div>
+                    <strong>50%</strong>
+                    <p>
+                        Categories in which products marketed
+                        toward women cost more.
+                    </p>
+                </div>
+
+                <div>
+                    <strong>20%</strong>
+                    <p>
+                        Categories in which products marketed
+                        toward men cost more.
+                    </p>
+                </div>
+
+                <div>
+                    <strong>20%</strong>
+                    <p>
+                        Categories with no statistically
+                        significant price difference.
+                    </p>
+                </div>
+
+                <div>
+                    <strong>10%</strong>
+                    <p>
+                        Categories with mixed results depending
+                        on the price measure.
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="small">
+                Source: GAO (2018), Table 1, p. 11.
+                Percentages represent the proportion of product
+                categories, not the amount by which prices
+                increased. Comparisons account for selected
+                observable product characteristics.
+            </p>
+
+            <p>
+                These findings demonstrate that gender-related
+                price disparities occur in certain product
+                categories. However, the researchers could not
+                determine whether gender bias, differences in
+                production costs, advertising expenses, or
+                consumer demand caused the disparities.
+            </p>
+
+            <h3>Does the pink tax always exist?</h3>
+
+            <p>
+                Research by Moshary et al. (2026) provides an
+                important alternative perspective.
+            </p>
+
+            <p>
+                Their analysis of personal care products found
+                widespread gender-targeted marketing, but also
+                substantial differences between the formulations
+                of products marketed toward men and women.
+            </p>
+
+            <p>
+                When researchers restricted their analysis to
+                products with similar ingredients, the evidence
+                for a consistent price premium on products
+                marketed toward women became substantially weaker.
+            </p>
+
+            <div class="pullquote">
+                A difference in price does not necessarily
+                mean that two products are equivalent.
+            </div>
+
+            <p>
+                These findings highlight the importance of
+                controlling for product characteristics before
+                drawing conclusions about pricing inequality.
+                They also provide a foundation for this project's
+                attempt to examine color as the primary variable.
+            </p>
+
+        </section>
+
+
+        <!-- SECTION 04: RESEARCH METHODOLOGY -->
+
+        <section id="methodology" class="rose">
+
+            <p class="eyebrow">
+                04 / SHOPPING FOR ANSWERS
+            </p>
+
+            <h2>Investigating the price of pink.</h2>
+
+            <h3>Research question</h3>
+
+            <p class="lead">
+                On average, by what percentage, if any, are
+                pink products more expensive than comparable
+                products in other colors, and how consistent
+                are these differences across retailers?
+            </p>
+
+            <div class="research-statistics">
+
+                <div>
+                    <strong>13</strong>
+                    <p>Product pairs</p>
+                </div>
+
+                <div>
+                    <strong>4</strong>
+                    <p>Retailers</p>
+                </div>
+
+                <div>
+                    <strong>48</strong>
+                    <p>Available price comparisons</p>
+                </div>
+
+                <div>
+                    <strong>2</strong>
+                    <p>Research samples</p>
+                </div>
+
+            </div>
+
+            <h3>Data collection</h3>
+
+            <p>
+                Retail prices were collected from Martin's Super
+                Markets, Target, Walmart, and Amazon in December
+                2026. The investigation began with products
+                identified at Martin's and was expanded to
+                include corresponding products at the other
+                three retailers.
+            </p>
+
+            <p>
+                Products were selected with the intention of
+                comparing equivalent or closely comparable
+                items that differed primarily in color or
+                gender-associated appearance.
+            </p>
+
+            <div class="method-grid">
+
+                <div>
+
+                    <p class="eyebrow">SAMPLE 01</p>
+
+                    <h3>Original observations</h3>
+
+                    <p>
+                        Eight product pairs were initially
+                        identified through observations at
+                        Martin's and then compared across
+                        retailers.
+                    </p>
+
+                    <p>
+                        Because noticeable price differences
+                        helped motivate the initial investigation,
+                        this sample may be affected by selection
+                        bias.
+                    </p>
+
+                    <p>
+                        <strong>Available comparisons: 30</strong>
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <p class="eyebrow">SAMPLE 02</p>
+
+                    <h3>Additional observations</h3>
+
+                    <p>
+                        Five additional product pairs were
+                        selected in an effort to reduce the
+                        influence of the original selection method.
+                    </p>
+
+                    <p>
+                        Pink and black were used as the comparison
+                        colors for these additional products.
+                        This sample is not assumed to be fully
+                        random or representative.
+                    </p>
+
+                    <p>
+                        <strong>Available comparisons: 18</strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+            <h3>Research variables</h3>
+
+            <div class="research-table">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Variable</th>
+                            <th scope="col">Application</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Independent variable</td>
+                            <td>Product color</td>
+                        </tr>
+
+                        <tr>
+                            <td>Dependent variable</td>
+                            <td>Advertised retail price</td>
+                        </tr>
+
+                        <tr>
+                            <td>Additional explanatory variable</td>
+                            <td>Retailer</td>
+                        </tr>
+
+                        <tr>
+                            <td>Intended controlled variables</td>
+                            <td>
+                                Brand, model, quantity, size,
+                                and functionality
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Potential confounding variables</td>
+                            <td>
+                                Discounts, manufacturing costs,
+                                ingredients, inventory, demand,
+                                and product quality
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p>
+                Of the 52 potential product-retailer comparisons,
+                48 were available. The four unavailable comparisons
+                were excluded rather than treated as zero.
+                Each available product-retailer pair received
+                equal weight in the analysis.
+            </p>
+
+        </section>
+
+
+        <!-- SECTION 05: QUANTITATIVE ANALYSIS -->
+
+        <section id="numbers">
+
+            <p class="eyebrow">
+                05 / QUANTITATIVE ANALYSIS
+            </p>
+
+            <h2>Pink by the numbers.</h2>
+
+            <p class="lead">
+                A price difference is easy to notice.
+                Understanding what it means requires
+                a closer look.
+            </p>
+
+            <h3>Percentage price difference</h3>
+
+            <p>
+                The percentage price difference was calculated
+                by subtracting the comparison product's price
+                from the pink product's price, dividing by the
+                comparison price, and multiplying by 100.
+            </p>
+
+            <div class="formula">
+                Percentage difference =
+                (Pink price − Comparison price)
+                ÷ Comparison price × 100
+            </div>
+
+            <p>
+                A positive result indicates that pink costs
+                more. A negative result indicates that pink
+                costs less, while zero indicates identical
+                advertised prices.
+            </p>
+
+            <h3>Mean and median</h3>
+
+            <p>
+                The mean represents the average percentage
+                price difference across the selected observations.
+                The median represents the middle value of an
+                ordered dataset, or the average of the two
+                middle values when the dataset contains an
+                even number of observations.
+            </p>
+
+            <p>
+                Comparing these two measures helps reveal whether
+                unusually large price differences disproportionately
+                influence the average.
+            </p>
+
+            <div class="formula">
+                Mean = Sum of percentage differences
+                ÷ Number of comparisons
+            </div>
+
+            <h3>Standard deviation</h3>
+
+            <p>
+                Standard deviation measures how widely the
+                percentage differences vary around their mean.
+                A larger standard deviation indicates greater
+                variation in the observed pricing differences.
+            </p>
+
+            <p>
+                The interactive dashboard reports the sample
+                standard deviation in percentage points.
+            </p>
+
+            <h3>Probability</h3>
+
+            <p>
+                Empirical probability measures how frequently
+                an outcome occurs within the observed dataset.
+            </p>
+
+            <div class="formula">
+                P(Pink costs more) =
+                Number of higher-priced pink comparisons
+                ÷ Total available comparisons
+            </div>
+
+            <p>
+                Conditional probability allows the analysis
+                to focus on a particular retailer or
+                research sample.
+            </p>
+
+            <div class="formula">
+                P(Pink costs more | Retailer) =
+                Higher-priced pink comparisons at that retailer
+                ÷ Available comparisons at that retailer
+            </div>
+
+            <p>
+                These probabilities describe the collected
+                observations rather than predicting the pricing
+                of every product sold by a retailer.
+            </p>
+
+            <h3>Explore the collected data</h3>
+
+            <p class="notice">
+                Select a research sample and retailer to explore
+                how the statistical results change depending
+                on which observations are included.
+            </p>
+
+            <div id="chart"></div>
+
+            <p id="stats" aria-live="polite"></p>
+
+
+            <!-- COMBINED PROBABILITY RESULTS -->
+
+            <h3>How often did pink actually cost more?</h3>
+
+            <p class="small">
+                The following results represent the complete
+                dataset of 48 available comparisons, regardless
+                of the filters selected above.
+            </p>
+
+            <div class="research-statistics">
+
+                <div>
+                    <strong>33.33%</strong>
+                    <p>Pink was more expensive.</p>
+                </div>
+
+                <div>
+                    <strong>64.58%</strong>
+                    <p>Both colors had identical prices.</p>
+                </div>
+
+                <div>
+                    <strong>2.08%</strong>
+                    <p>Pink was less expensive.</p>
+                </div>
+
+            </div>
+
+            <div class="probability-bar"
+                 role="img"
+                 aria-label="16 comparisons showed pink costing more, 31 showed equal prices, and 1 showed pink costing less.">
+
+                <div class="more-expensive"
+                     style="width: 33.3333%"></div>
+
+                <div class="same-price"
+                     style="width: 64.5833%"></div>
+
+                <div class="less-expensive"
+                     style="width: 2.0834%"></div>
+
+            </div>
+
+            <div class="chart-legend">
+
+                <span>Pink: More expensive</span>
+                <span>Gray: Same price</span>
+                <span>Green: Less expensive</span>
+
+            </div>
+
+            <p>
+                Of the 48 available price comparisons,
+                16 showed pink products costing more,
+                31 showed identical prices, and one
+                showed pink costing less.
+            </p>
+
+            <div class="formula">
+                P(Pink costs more) = 16 ÷ 48 = 33.33%
+            </div>
+
+            <p>
+                Although the average percentage price difference
+                was positive, the majority of observations
+                showed no difference in price. Therefore,
+                the average alone does not provide a complete
+                representation of the dataset.
+            </p>
+
+            <h3>Does the retailer matter?</h3>
+
+            <div class="research-table">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th scope="col">Retailer</th>
+                            <th scope="col">Mean premium</th>
+                            <th scope="col">Pink costs more</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Martin's</td>
+                            <td>18.53%</td>
+                            <td>8/13 = 61.54%</td>
+                        </tr>
+
+                        <tr>
+                            <td>Amazon</td>
+                            <td>9.39%</td>
+                            <td>6/13 = 46.15%</td>
+                        </tr>
+
+                        <tr>
+                            <td>Walmart</td>
+                            <td>0.77%</td>
+                            <td>2/11 = 18.18%</td>
+                        </tr>
+
+                        <tr>
+                            <td>Target</td>
+                            <td>0.00%</td>
+                            <td>0/11 = 0.00%</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="formula">
+                P(Pink costs more | Martin's)
+                = 8 ÷ 13 = 61.54%
+            </div>
+
+            <p>
+                The conditional probabilities vary considerably
+                across retailers. Martin's had the highest
+                observed frequency of pink price premiums,
+                whereas Target exhibited no price differences
+                in the collected sample.
+            </p>
+
+            <p>
+                These findings suggest that retailer-specific
+                pricing practices may be relevant to understanding
+                the observed disparities. However, the original
+                selection method, missing comparisons, and limited
+                sample size prevent these results from being
+                generalized to all products sold by these retailers.
+            </p>
+
+        </section>
+
+
+        <!-- SECTION 06: SELECTION BIAS -->
+
+        <section id="sampling" class="dark">
+
+            <p class="eyebrow">
+                06 / THE DATA WE CHOOSE
+            </p>
+
+            <h2>Same question. Different data.</h2>
+
+            <p class="lead">
+                The way we collect information can influence
+                the conclusions we draw from it.
+            </p>
+
+            <p>
+                The initial investigation focused on products
+                noticed at Martin's Super Markets before
+                expanding to other retailers. This approach
+                created the possibility of selection bias.
+            </p>
+
+            <p>
+                Products with noticeable price disparities may
+                have been more likely to attract attention
+                than products with identical prices.
+                Consequently, the original sample may
+                overrepresent instances in which pink products
+                were more expensive.
+            </p>
+
+            <p>
+                To address this concern, additional product
+                pairs were collected and analyzed separately
+                from the original observations.
+            </p>
+
+
+            <!-- SAMPLE COMPARISON GRAPH -->
+
+            <div class="sample-comparison">
+
+                <h3>
+                    How does product selection affect our findings?
+                </h3>
+
+                <p class="small">
+                    Average percentage price difference by research sample
+                </p>
+
+                <div class="sample-row">
+                    <span>Original sample</span>
+                    <strong>11.52%</strong>
+                </div>
+
+                <div class="sample-track">
+                    <div class="sample-bar"
+                         style="width: 96%"></div>
+                </div>
+
+                <div class="sample-row">
+                    <span>Second sample</span>
+                    <strong>1.44%</strong>
+                </div>
+
+                <div class="sample-track">
+                    <div class="sample-bar"
+                         style="width: 12%"></div>
+                </div>
+
+                <div class="sample-row">
+                    <span>Combined sample</span>
+                    <strong>7.74%</strong>
+                </div>
+
+                <div class="sample-track">
+                    <div class="sample-bar"
+                         style="width: 64.5%"></div>
+                </div>
+
+                <p class="small">
+                    Source: Original retail pricing observations,
+                    December 2026. Bars share a scale from
+                    0% to 12%.
+                </p>
+
+            </div>
+
+            <div class="highlight-stat">
+
+                <strong>87.5%</strong>
+
+                <p>
+                    Approximate relative decrease in the average
+                    pink price premium between the original
+                    and second samples.
+                </p>
+
+            </div>
+
+            <p>
+                The original sample of 30 available comparisons
+                produced an average price premium of 11.52%.
+                However, the second sample of 18 comparisons
+                produced an average premium of only 1.44%.
+                This represents a decrease of approximately
+                10.08 percentage points.
+            </p>
+
+            <div class="pullquote">
+                What we choose to measure can shape
+                what we believe to be true.
+            </div>
+
+            <p>
+                The substantial difference between the two
+                samples illustrates the potential influence
+                of selection bias. Had the investigation ended
+                after the initial sample, the findings would
+                have suggested a considerably larger
+                price premium.
+            </p>
+
+            <p>
+                The frequency of higher-priced pink products
+                also decreased from 50% in the original sample
+                to approximately 5.56% in the second sample.
+            </p>
+
+            <div class="formula">
+                Original sample: 15 ÷ 30 = 50%
+                <br>
+                Second sample: 1 ÷ 18 = 5.56%
+            </div>
+
+            <p>
+                However, differences in product categories and
+                characteristics may also contribute to this change.
+                The second sample reduces concerns about the
+                original selection method but does not eliminate
+                all sources of bias.
+            </p>
+
+            <p>
+                Use the interactive research dashboard to compare
+                the mean, median, standard deviation, and empirical
+                probability across both samples.
+            </p>
+
+            <a class="button" href="#numbers">
+                Compare the samples ↗
+            </a>
+
+        </section>
+
+
+        <!-- SECTION 07: OUTLIER ANALYSIS -->
+
+        <section id="outliers">
+
+            <p class="eyebrow">
+                07 / BEYOND THE AVERAGE
+            </p>
+
+            <h2>One observation. A different story.</h2>
+
+            <p>
+                An unusually large price difference was observed
+                in the water bottle comparison at Martin's.
+            </p>
+
+            <div class="price-comparison">
+
+                <div class="pink-comparison">
+
+                    <small>PINK WATER BOTTLE</small>
+
+                    <strong>$8.99</strong>
+
+                </div>
+
+                <div class="neutral-comparison">
+
+                    <small>COMPARISON WATER BOTTLE</small>
+
+                    <strong>$3.49</strong>
+
+                </div>
+
+            </div>
+
+            <div class="large-stat">
+
+                <strong>157.59%</strong>
+
+                <p>Higher advertised price</p>
+
+            </div>
+
+            <div class="formula">
+                ($8.99 − $3.49) ÷ $3.49 × 100
+                = 157.59%
+            </div>
+
+            <p>
+                This observation is unusually large relative
+                to the other collected price differences.
+                Because the mean incorporates the magnitude
+                of every observation, extreme values can
+                substantially affect it.
+            </p>
+
+            <p>
+                The median is less sensitive to extreme
+                observations because it depends on the position
+                of values within the ordered dataset rather
+                than their total magnitude.
+            </p>
+
+            <h3>
+                How much can one observation change the average?
+            </h3>
+
+            <div class="research-statistics">
+
+                <div>
+                    <strong>7.74%</strong>
+                    <p>
+                        Mean including the water bottle comparison.
+                    </p>
+                </div>
+
+                <div>
+                    <strong>4.55%</strong>
+                    <p>
+                        Mean excluding the water bottle comparison.
+                    </p>
+                </div>
+
+                <div>
+                    <strong>0%</strong>
+                    <p>Median percentage price difference.</p>
+                </div>
+
+            </div>
+
+            <div class="formula">
+                Mean without the outlier =
+                Sum of remaining percentage differences
+                ÷ 47 = 4.55%
+            </div>
+
+            <p>
+                Removing this single observation decreases the
+                combined mean from 7.74% to 4.55%, a difference
+                of approximately 3.19 percentage points.
+            </p>
+
+            <p>
+                Meanwhile, the median remains at zero.
+                This demonstrates that the mean is more
+                sensitive to unusually large observations
+                than the median.
+            </p>
+
+            <p>
+                An outlier should not automatically be removed
+                simply because it changes the results.
+                Its validity, product comparability, and
+                influence on the analysis should instead
+                be examined.
+            </p>
+
+            <p>
+                The water bottle comparison is retained in the
+                primary analysis. The alternative calculation
+                is presented as a sensitivity analysis to
+                demonstrate how strongly one observation
+                influences the overall findings.
+            </p>
+
+            <p class="notice">
+                The recorded price difference does not establish
+                that color alone caused the difference in price.
+            </p>
+
+        </section>
+
+
+        <!-- SECTION 08: CONFOUNDERS AND LIMITATIONS -->
+
+        <section id="limitations">
+
+            <p class="eyebrow">
+                08 / CRITICAL INTERPRETATION
+            </p>
+
+            <h2>What the numbers don't tell us.</h2>
+
+            <p class="lead">
+                An observed association is not necessarily
+                a causal relationship.
+            </p>
+
+            <p>
+                Although this investigation identifies
+                differences in advertised prices, it cannot
+                determine the precise reasons behind those
+                differences.
+            </p>
+
+            <div class="limitation-grid">
+
+                <div>
+
+                    <h3>Consumer demand</h3>
+
+                    <p>
+                        Certain colors may be more popular,
+                        influencing what consumers are willing
+                        to pay.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Manufacturing</h3>
+
+                    <p>
+                        Materials, pigments, ingredients,
+                        packaging, or production processes
+                        may differ.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Promotions</h3>
+
+                    <p>
+                        Temporary sales and clearance pricing
+                        may create differences between
+                        product variations.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Retailer strategies</h3>
+
+                    <p>
+                        Different retailers may use different
+                        pricing, inventory, and marketing
+                        strategies.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Product comparability</h3>
+
+                    <p>
+                        Products that appear similar may differ
+                        in quality, quantity, formulation,
+                        or functionality.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>Sample size</h3>
+
+                    <p>
+                        Thirteen product pairs cannot represent
+                        the entire consumer marketplace.
+                        Repeated comparisons of the same products
+                        across retailers are not fully independent.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <p>
+                Additionally, advertised prices may differ from
+                the prices consumers actually pay. The research
+                did not measure sales volume, purchasing behavior,
+                consumer gender, or individuals' motivations
+                for selecting particular colors.
+            </p>
+
+            <p>
+                Therefore, the findings cannot establish that
+                consumers purchase pink products because of
+                social pressure or that retailers intentionally
+                engage in gender discrimination.
+            </p>
+
+            <h3>How could this research be improved?</h3>
+
+            <p>
+                A larger investigation could use a predefined
+                sampling procedure, verify identical product
+                specifications, document promotional pricing,
+                and collect prices over multiple time periods.
+                Consumer surveys could also help investigate
+                whether gender-based social expectations influence
+                color preferences and willingness to pay.
+            </p>
+
+        </section>
+
+
+        <!-- SECTION 09: SOCIAL JUSTICE AND CONCLUSION -->
+
+        <section id="conclusion" class="rose">
+
+            <p class="eyebrow">
+                09 / THE COST OF CONFORMITY
+            </p>
+
+            <h2>Should a social norm have a price?</h2>
+
+            <p class="lead">
+                The issue is not the color itself.
+                It is the potential economic consequence
+                of the meaning society assigns to it.
+            </p>
+
+            <p>
+                Gender-associated colors can influence how
+                products are presented, marketed, and perceived.
+                If products associated with a particular gender
+                consistently carry additional costs, these
+                differences may contribute to unequal financial
+                burdens for consumers.
+            </p>
+
+            <p>
+                Such expenses may be particularly concerning
+                when considered alongside existing economic
+                inequalities. Even relatively small differences
+                could accumulate through repeated purchases
+                over time.
+            </p>
+
+            <p>
+                However, economic justice also requires that
+                claims about inequality be supported by
+                carefully collected and accurately interpreted
+                evidence.
+            </p>
+
+            <h3>What did this investigation reveal?</h3>
+
+            <div class="final-answer">
+
+                <p class="eyebrow">
+                    THE ANSWER TO OUR RESEARCH QUESTION
+                </p>
+
+                <strong>7.74%</strong>
+
+                <p>
+                    Average observed price premium across
+                    all 48 available comparisons.
+                </p>
+
+            </div>
+
+            <p>
+                Across the combined dataset, pink products
+                were priced approximately 7.74% higher on
+                average than their comparison products.
+                However, the median price difference was 0%,
+                and only one-third of the observations
+                showed a higher price for pink.
+            </p>
+
+            <p>
+                Consequently, although additional costs
+                associated with pink products were observed,
+                the findings do not support the conclusion
+                that purchasing pink universally comes at an
+                additional cost. Instead, the results demonstrate
+                considerable variation across products,
+                retailers, and sampling methods.
+            </p>
+
+            <p>
+                The differences between the two samples also
+                highlight the potential influence of selection
+                bias, while the unusually large water bottle
+                price difference demonstrates the importance
+                of interpreting averages alongside other
+                statistical measures.
+            </p>
+
+            <p>
+                The potential economic consequences of
+                gender-based social norms deserve attention,
+                but claims about those consequences must remain
+                grounded in reliable and appropriately interpreted
+                quantitative evidence. This investigation does
+                not establish that social expectations or
+                gender discrimination caused the observed
+                price differences.
+            </p>
+
+            <h3>What can consumers do?</h3>
+
+            <ul class="action-list">
+
+                <li>
+                    Compare prices across different colors
+                    and retailers.
+                </li>
+
+                <li>
+                    Compare product quantities, specifications,
+                    and unit prices.
+                </li>
+
+                <li>
+                    Recognize how gender-associated marketing
+                    may influence purchasing decisions.
+                </li>
+
+                <li>
+                    Question unsupported claims about pricing
+                    disparities and examine the evidence
+                    behind them.
+                </li>
+
+            </ul>
+
+            <div class="closing-statement">
+
+                <h2>
+                    Choose the color.<br>
+                    Question the cost.
+                </h2>
+
+                <p>
+                    No consumer should feel that their identity
+                    or personal preferences must dictate
+                    what they can afford.
+                </p>
+
+                <a class="button" href="#shop">
+                    Revisit the storefront ↗
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 10: REFERENCES -->
+
+        <section id="sources">
+
+            <p class="eyebrow">
+                10 / BEHIND THE RESEARCH
+            </p>
+
+            <h2>Sources and references.</h2>
+
+            <div class="references">
+
+                <p>
+
+                    Abuli, L. (n.d.).
+                    <em>Pink &amp; femininity.</em>
+                    [Student course presentation].
+                    University of Washington.
+
+                    <a href="https://digital.lib.washington.edu/server/api/core/bitstreams/b093cde3-ecd0-4b60-970b-3d6e95b0ad6b/content"
+                       target="_blank" rel="noopener">
+
+                        View presentation ↗
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    Davis, J. T. M., Robertson, E.,
+                    Lew-Levy, S., Neldner, K.,
+                    Kapitany, R., Nielsen, M.,
+                    &amp; Hines, M. (2021).
+
+                    Cultural components of sex differences
+                    in color preference.
+
+                    <em>Child Development, 92</em>(4),
+                    1574–1589.
+
+                    <a href="https://doi.org/10.1111/cdev.13528"
+                       target="_blank" rel="noopener">
+
+                        https://doi.org/10.1111/cdev.13528
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    Moshary, S., Tuchman, A.,
+                    &amp; Vajravelu, N. (2026).
+
+                    Gender-based pricing in consumer packaged
+                    goods: A pink tax?
+
+                    <em>Marketing Science.</em>
+
+                    <a href="https://doi.org/10.1287/mksc.2023.1452"
+                       target="_blank" rel="noopener">
+
+                        https://doi.org/10.1287/mksc.2023.1452
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    The Know Editors. (2026, September 3).
+
+                    <em>
+                        What is the pink tax and why does
+                        it matter?
+                    </em>
+
+                    J.P. Morgan Wealth Management.
+
+                    <a href="https://www.chase.com/personal/investments/learning-and-insights/article/the-problematic-pink-tax"
+                       target="_blank" rel="noopener">
+
+                        Read article ↗
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    U.S. Government Accountability Office. (2018).
+
+                    <em>
+                        Consumer protection: Gender-related
+                        price differences for goods and services
+                    </em>
+
+                    (GAO-18-500).
+
+                    <a href="https://www.gao.gov/assets/gao-18-500.pdf"
+                       target="_blank" rel="noopener">
+
+                        Read full report ↗
+
+                    </a>
+
+                </p>
+
+            </div>
+
+<div class="dataset-download">
+
+    <p class="eyebrow">
+        RESEARCH TRANSPARENCY
+    </p>
+
+    <h2>Explore the evidence.</h2>
+
+    <p>
+        Access the original pricing observations,
+        compare both research samples, and reproduce
+        the statistical calculations presented
+        throughout this investigation.
+    </p>
+
+    <a class="dataset-file"
+       href="pink-tax-data.xlsx"
+       download>
+
+        <div>
+            <strong>Original Research Dataset</strong>
+
+            <p>
+                Excel spreadsheet · 4 worksheets
+            </p>
+
+            <p>
+                13 product pairs · 4 retailers ·
+                48 available comparisons
+            </p>
+        </div>
+
+        <span class="download-icon">↓</span>
+
+    </a>
+
+    <p class="small">
+        All four unavailable comparisons are documented
+        in the spreadsheet and excluded from the
+        statistical analysis.
+    </p>
+
+</div>
+
+            <h3>Original pricing data</h3>
+
+            <p>
+                Retail pricing observations collected in
+                December 2026 for this project.
+            </p>
+
+            <p>
+
+                <a href="https://www.martins-supermarkets.com/"
+                   target="_blank" rel="noopener">
+
+                    Martin's Super Markets
+
+                </a>
+
+                ·
+
+                <a href="https://www.target.com/"
+                   target="_blank" rel="noopener">
+
+                    Target
+
+                </a>
+
+                ·
+
+                <a href="https://www.walmart.com/"
+                   target="_blank" rel="noopener">
+
+                    Walmart
+
+                </a>
+
+                ·
+
+                <a href="https://www.amazon.com/"
+                   target="_blank" rel="noopener">
+
+                    Amazon
+
+                </a>
+
+            </p>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <strong>The Price of Pink.</strong>
+
+            <p>
+                Does following a social norm
+                come at an extra cost?
+            </p>
+
+            <p>
+                Zahraa Alnasari · How Data Shapes Our World
+                · Saint Mary's College · December 2026
+            </p>
+
+            <p class="small">
+                An independent educational research project.
+                This website is not affiliated with the
+                retailers mentioned and does not process
+                purchases or payments.
+            </p>
+
+            <a href="#home">Back to top ↑</a>
+
+        </footer>
+
+    </main>
+
+
+    <!-- INTERACTIVE SHOPPING BAG -->
+
+    <dialog id="bag" aria-labelledby="bagTitle">
+
+        <div class="baghead">
+
+            <h2 id="bagTitle">Your bag</h2>
+
+            <button id="closeBag" aria-label="Close bag">
+                ✕
+            </button>
+
+        </div>
+
+        <div id="items"></div>
+
+        <div id="totals"></div>
+
+        <button class="button" id="checkout">
+            Reveal the price difference
+        </button>
+
+        <div id="reveal" aria-live="polite"></div>
+
+    </dialog>
+<button id="backToTop"
+        aria-label="Back to top"
+        title="Back to top">
+    ↑
+</button>
+</body>
+
+</html>
